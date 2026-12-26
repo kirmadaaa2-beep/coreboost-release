@@ -1,0 +1,14 @@
+{
+    "version":  "0.5.0",
+    "channel":  "stable",
+    "binary_url":  "https://github.com/kirmadaaa2-beep/coreboost-release/releases/download/v0.5.0/coreboost.exe",
+    "binary_sha256":  "2083287d31a36d7189558a972edb8d2d9062deef3a88065c3a96c8e930e291a1",
+    "binary_size_bytes":  4247552,
+    "release_notes":  "Google Sign-In OAuth JSON integration; Fixed Reduce Motion persistence; GitHub auto-update support",
+    "whats_new":  [
+                      "Google Sign-In OAuth JSON integration",
+                      "Fixed Reduce Motion persistence",
+                      "GitHub auto-update support"
+                  ],
+    "signature_b64":  "1x9E+HirMYQG39bANPQKYM9oT4EzLEOtKBg/+M8WzDJb+D0kpHKtNSeY2UFvuchX8Z8NLiSDrEhQarGWRzBlWQ=="
+}
